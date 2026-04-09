@@ -6,7 +6,7 @@ from telegram.ext import Application, CommandHandler, CallbackQueryHandler, Mess
 
 # --- НАСТРОЙКИ ---
 BOT_TOKEN = os.getenv("BOT_TOKEN", "8792980955:AAEERW4-eNwGc-833vnsHL098dUShb6ZSss")
-WEBSITE_URL = "https://floripacco.ru"
+WEBSITE_URL = "https://floripacco.ru/catalog"
 
 # --- ТЕКСТЫ СООБЩЕНИЙ ---
 
